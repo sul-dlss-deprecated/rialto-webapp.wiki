@@ -1,3 +1,3 @@
 Welcome to the rialto-webapp wiki!
 
-[Solr data models]
+[[Solr data models]]
