@@ -39,7 +39,7 @@ Field               | Expected Data Type | Cardinality | Definition
 ------------------- | ------------------ | ----------- | ----------------------
 `title_tesi` | String | 1 | The publication's name. Tokenized so that partial matches will occur.
 `alternative_title_tesim` | String | 0-n | The publications's alternative title. Tokenized so that partial matches will occur.
-`cites_ssim`|| 0-n | Relates a document to another document that is cited by the first document as reference, comment, review, quotation or for another purpose.
+`cites_ssim`| URI of a document| 0-n | Relates a document to another document that is cited by the first document as reference, comment, review, quotation or for another purpose.
 `doi_ssim`|| 0-1 | Digital Object Identifier for the publication.
 `identifier_ssim`| IRI | 1-n | Identifier for the resource. May be from multiple sources.
 `link_ssim` | URI | 0-n | (Preferably, permanent) URL for accessing the resource on the internet.
