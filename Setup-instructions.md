@@ -16,4 +16,6 @@ On production, we deploy this via a Docker container.  That means we need to hav
     1. `git clone https://github.com/sul-dlss-labs/rialto-webapp.git`
     1. `gem install bundler`
     1. `bundle install`
+    1. Copy `config/master.key` out of shared configs
+1. `RDS_DB_NAME=rialtodevelopment RDS_USERNAME=rialto RDS_PASSWORD=<omitted> RDS_HOSTNAME=rialto-development-rds.clqwjadk8neo.us-west-2.rds.amazonaws.com RDS_PORT=5432 RAILS_ENV=production rake db:migrate`
 
