@@ -3,7 +3,7 @@ All models have the following fields:
 Field               | Expected Data Type | Cardinality | Definition
 ------------------- | ------------------ | ----------- | ----------------------
 `id` | URI | 1 | The identifier of the resource
-`type_ssi` | URI | 1 | This is a URI to one of the types in: https://github.com/sul-dlss/rialto/wiki/RIALTO-Data-Models-&-Profiles
+`type_ssi` | String | 1 | This is a string `Person`, `Organization`, `Grant`, `Project`, `Concept`, `Publication` corresponding to one of the types in: https://github.com/sul-dlss/rialto/wiki/RIALTO-Data-Models-&-Profiles
 
 # Person
 
