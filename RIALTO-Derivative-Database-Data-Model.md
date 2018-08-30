@@ -29,7 +29,7 @@ Field               | Expected Data Type | Cardinality | Definition
 `metadata`/`name` | String | 1 | Name of the organization
 `metadata`/`department` | String | 1 | Name of the department
 `metadata`/`type` | String | 1 | Type of organization (w/in an organization hierarchy)
-`metadata`/`country` | String | 1 | Name of the country the organization is within
+`metadata`/`country` | String, ISO-3166-1 alpha-3| 1 | Three letter country code the organization is within
 
 # Join Tables
 
