@@ -3,7 +3,7 @@ On production, we deploy this via a Docker container.  That means we need to hav
 1. SSH to bastion host: `ssh -i ~/.ssh/rialto.pem ec2-user@<bastion host>`
 1. Add git and other dependencies as necessary. On a fresh machine I did:
     1. `sudo yum install -y git gcc make readline-devel openssl-devel postgresql-devel`
-1. Install ruby 2.4.4
+1. Install ruby 2.5.1
     1. `git clone git://github.com/rbenv/rbenv.git ~/.rbenv`
     1. `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc`
     1. `echo 'eval "$(rbenv init -)"' >> ~/.bashrc`
