@@ -11,7 +11,7 @@ On production, we deploy this via a Docker container.  That means we need to hav
     1. `git clone git://github.com/rbenv/ruby-build.git /tmp/ruby-build`
     1. `cd /tmp/ruby-build`
     1. `sudo ./install.sh`
-    1. `rbenv install 2.4.4 && rbenv global 2.4.4`
+    1. `rbenv install 2.5.1 && rbenv global 2.5.1`
 1. Install the webapp
     1. `git clone https://github.com/sul-dlss-labs/rialto-webapp.git`
     1. `gem install bundler`
